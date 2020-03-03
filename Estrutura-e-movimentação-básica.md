@@ -34,6 +34,7 @@ A ligação está feita da seguinte maneira:
 2. Pino **A-IB** na porta 5;
 3. Pino **B-IA** na porta 10;
 4. Pino **B-IB** Na porta 6;
+
 Além dos pinos de alimentação VCC e GND,  que deverá ser ligado na tensão de alimentação dos motores,  que no meu caso uma bateria de 6V. 
 
 EM DESENVOLVIMENTO!!! Aguarde futuras atualizações =)
