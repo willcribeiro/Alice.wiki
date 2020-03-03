@@ -6,6 +6,7 @@ O modelo do chassis optei por um mais próximo possível da versão mais conheci
 
 Foi utilizado um MDF de 6mm para a estrutura,  a qual foi cortada a lazer.  O modelo 3D do carro foi inspirado em um modelo de um robô utilizado em um jogo denominado [Escape Robot](https://www.instructables.com/id/Escape-Robot-RC-Car-for-an-Escape-Game/),  lá vocês podem encontrar os arquivos 3D para donwload e ver a cerca do jogo.  No meu caso,  eu estava apenas interessado em uma parte  no modelo do chassis do robô.  Futuramente editarei o modelo 3D para adicionar alguns furos estratégicos e retirar outros desnecessários.  
 
+## **Motores**
 O motor que estão sendo utilizados neste projeto são motores DC 6V,  com encoder já acoplado em seu eixo.
 
 <a><img src="https://i.ibb.co/Wsnv3jH/Captura-de-tela-de-2020-03-03-09-47-44.png" alt="Captura-de-tela-de-2020-03-03-09-47-44" border="0"></a>
