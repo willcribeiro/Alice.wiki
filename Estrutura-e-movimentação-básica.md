@@ -1,4 +1,4 @@
-Concluído.  Ultima Alteração 14/11/20
+Status: Concluído 
 
 ## **Chassis**
 
@@ -82,6 +82,8 @@ Com todas as peças eletrônicas montadas, basta apenas programar o robô para q
 Para testar o funcionamento básico dele, criei um código para que possa movimentar ele por meio de comandos no teclado. O código para a movimentação pode ser encontrada [aqui](https://github.com/willcribeiro/Alice/tree/master/ControleRemoto)
 
 Acesse a Wiki de [Alice](https://github.com/willcribeiro/Alice/wiki) para ver outros projetos utilizando este robô :)
+
+[Aqui](https://youtu.be/WEp61WMTmzY) é possível ver o vídeo do funcionamento do robô utilizando a programação citada acima. 
 
 ***
 
